@@ -1,18 +1,19 @@
 {
-  "name": "pyamg",
-  "version": "1.0.0",
-  "title": "مكتبة pyamg للغة APL",
-  "description": "الحلولات متعددة الشبكات الجبرية. كلمات عربية للغة APL تلف حزمة pyamg.",
-  "entry": "pyamg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyamg"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyamg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyamg"
+ "name": "pyamg",
+ "version": "1.0.0",
+ "title": "مكتبة pyamg للغة APL",
+ "description": "الحلولات متعددة الشبكات الجبرية. كلمات عربية للغة APL تلف حزمة pyamg.",
+ "entry": "pyamg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyamg"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyamg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyamg",
+ "package": "pyamg"
 }
